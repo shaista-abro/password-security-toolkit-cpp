@@ -1,0 +1,30 @@
+# Compiled binaries and build output
+*.exe
+*.obj
+*.o
+*.dll
+*.lib
+*.a
+*.pdb
+*.ilk
+*.out
+toolkit-tests
+build/
+dist/
+Debug/
+Release/
+x64/
+
+# Local editor settings
+.vscode/
+.vs/
+
+# Temporary files and local secrets
+*.tmp
+*.log
+.env
+.env.*
+*.user
+*.suo
+.DS_Store
+Thumbs.db
